@@ -1,0 +1,30 @@
+{
+    "dataset": "Concrete Compressive Strength",
+    "algoritma": "Random Forest Regressor",
+    "jumlah_data": 1030,
+    "fitur": [
+        "cement",
+        "blast_furnace_slag",
+        "fly_ash",
+        "water",
+        "superplasticizer",
+        "coarse_aggregate",
+        "fine_aggregate",
+        "age"
+    ],
+    "target": "compressive_strength",
+    "MAE": 3.7955636044728225,
+    "MSE": 31.190295643675835,
+    "RMSE": 5.584827270710871,
+    "R2": 0.8789577618039189,
+    "default": {
+        "cement": 272.9,
+        "blast_furnace_slag": 22.0,
+        "fly_ash": 0.0,
+        "water": 185.0,
+        "superplasticizer": 6.35,
+        "coarse_aggregate": 968.0,
+        "fine_aggregate": 779.51,
+        "age": 28.0
+    }
+}
